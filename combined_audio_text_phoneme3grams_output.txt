@@ -1,0 +1,19 @@
+===== Combined Audio+Text Search using Phoneme-3grams =====
+
+Query (clean): team coach match goal
+Query phoneme sequence: T IY M | K OW CH | M AH T CH | G OW L
+Query phoneme-3grams (first 20): ['T IY M', 'IY M |', 'M | K', '| K OW', 'K OW CH', 'OW CH |', 'CH | M', '| M AH', 'M AH T', 'AH T CH', 'T CH |', 'CH | G', '| G OW', 'G OW L']
+Vocabulary size (unique phoneme-3grams): 83
+
+===== RANKED RESULTS =====
+doc_id source                                                               content  cosine_score
+    T1   TEXT          The team won the match after a late goal and strong defense.        0.3722
+    A1    ASR           the teem won the match after a late gole and strong defence        0.2750
+    T2   TEXT          The coach praised the team for discipline and smart passing.        0.1782
+    A2    ASR the coch praised the team for discipline and smart pasing in the mash        0.1284
+
+===== DEBUG: PHONEME SEQUENCES (docs) =====
+T1 (TEXT) phonemes: T IY M | W AA N | M AH T CH | L AH T EH | G OW L | S T R AA NG | D EH F EH N S EH
+A1 (ASR) phonemes: T IY M | W AA N | M AH T CH | L AH T EH | G AA L EH | S T R AA NG | D EH F EH N K EH
+T2 (TEXT) phonemes: K OW CH | P R EY S EH D | T IY M | D IH S K IH P L IH N EH | S M AH R T | P AH S S IH NG
+A2 (ASR) phonemes: K AA CH | P R EY S EH D | T IY M | D IH S K IH P L IH N EH | S M AH R T | P AH S IH NG | M AH SH
