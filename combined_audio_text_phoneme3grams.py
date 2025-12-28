@@ -1,5 +1,5 @@
 """
-Option 2 - Search for combined audio and text files (ASR + text) using phoneme-3grams
+Search for combined audio and text files (ASR + text) using phoneme-3grams
 
 A.1 Create 2 short clean text documents and 2 ASR documents (noisy transcripts).
 A.2 Insert ASR errors in words that appear in the query (diverse errors across docs).
